@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Shortener - Encurtador de Links</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔗 URL Shortener</h1>
+            <p class="subtitle">Encurte suas URLs longas de forma rápida e fácil</p>
+        </header>
+
+        <div class="shortener-section">
+            <div class="input-group">
+                <input 
+                    type="url" 
+                    id="url-input" 
+                    placeholder="Cole ou digite uma URL aqui..."
+                    autocomplete="off"
+                >
+                <button id="shorten-btn">Encurtar</button>
+            </div>
+            <div id="error-message" class="error-message"></div>
+        </div>
+
+        <div class="history-section">
+            <h2>Histórico de URLs</h2>
+            <div id="url-list" class="url-list"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Desenvolvido por <strong>Antonio Davi Duarte</strong></p>
+    </footer>
+
+    <script src="src/types.ts" type="module"></script>
+    <script src="src/utils/urlGenerator.ts" type="module"></script>
+    <script src="src/utils/storage.ts" type="module"></script>
+    <script src="src/app.ts" type="module"></script>
+</body>
+</html>
+
